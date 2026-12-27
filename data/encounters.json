@@ -1,0 +1,23 @@
+[
+    {
+        "tier": 99,
+        "location_id": 0,
+        "is_boss": 1,
+        "weight": 40,
+        "slots": [33, 34, 35, 36]
+    },
+    {
+        "tier": 99,
+        "location_id": 0,
+        "is_boss": 1,
+        "weight": 35,
+        "slots": [33, 33, 36]
+    },
+    {
+        "tier": 99,
+        "location_id": 0,
+        "is_boss": 1,
+        "weight": 25,
+        "slots": [34, 35, 35, 36]
+    }
+]

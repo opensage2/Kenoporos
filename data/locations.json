@@ -1,0 +1,95 @@
+{
+    "locations": [
+        {
+            "id": 1,
+            "name": "Factorium Perimeter",
+            "description": "The fortified approaches and slag-roads surrounding your own Factorium. Defending home turf carries no corporate tariff.",
+            "category_pool": [0, 1, 3],
+            "starting_threat": 0,
+            "starting_influence": 0,
+            "hazard_type": 1,
+            "base_payout": 180,
+            "escalation_rate": 10,
+            "escalation_type": 1,
+            "owner_faction_id": 0
+        },
+        {
+            "id": 2,
+            "name": "The Silica Wastes",
+            "description": "An endless desert of razor-sharp, irradiated glass. Stalked by ancient mechanical predators and snipers.",
+            "category_pool": [1],
+            "starting_threat": 0,
+            "starting_influence": 40,
+            "hazard_type": 1,
+            "base_payout": 220,
+            "escalation_rate": 15,
+            "escalation_type": 1,
+            "owner_faction_id": 1
+        },
+        {
+            "id": 3,
+            "name": "The Drowned Basin",
+            "description": "A terraforming failure rotting under irradiated brine. Survival requires fighting through rusted, half-submerged drilling rigs.",
+            "category_pool": [2],
+            "starting_threat": 0,
+            "starting_influence": 55,
+            "hazard_type": 3,
+            "base_payout": 220,
+            "escalation_rate": 20,
+            "escalation_type": 2,
+            "owner_faction_id": 2
+        },
+        {
+            "id": 4,
+            "name": "The Scrapper's Tract",
+            "description": "A lawless sprawl of lashed-together salvage yards and shanty-trenches. Expect high-dodge Scum and positional reshuffling.",
+            "category_pool": [3],
+            "starting_threat": 10,
+            "starting_influence": 30,
+            "hazard_type": 1,
+            "base_payout": 250,
+            "escalation_rate": 15,
+            "escalation_type": 2,
+            "owner_faction_id": 5
+        },
+        {
+            "id": 5,
+            "name": "The Cinder-Forge Wastes",
+            "description": "The blazing, industrialized heartland of the zealots. Expect massive psychological stress and armor-melting holy fire.",
+            "category_pool": [5, 4],
+            "starting_threat": 25,
+            "starting_influence": 60,
+            "hazard_type": 2,
+            "base_payout": 280,
+            "escalation_rate": 20,
+            "escalation_type": 1,
+            "owner_faction_id": 4
+        },
+        {
+            "id": 6,
+            "name": "The Palatine Tract",
+            "description": "Heavily fortified, isolated sanctuaries of the Imperial Throne, sealed from the rot of the Outlands. Stun resistance is vital against their royal retainers.",
+            "category_pool": [4],
+            "starting_threat": 35,
+            "starting_influence": 75,
+            "hazard_type": 3,
+            "base_payout": 320,
+            "escalation_rate": 25,
+            "escalation_type": 3,
+            "owner_faction_id": 3
+        },
+        {
+            "id": 7,
+            "name": "The Acheron Ash-Basin",
+            "description": "A geothermally unstable crust-mining depression. The air is toxic ash, and automated overseers enforce labor through extreme heat.",
+            "category_pool": [6, 1],
+            "starting_threat": 40,
+            "starting_influence": 45,
+            "hazard_type": 2,
+            "base_payout": 360,
+            "escalation_rate": 30,
+            "escalation_type": 3,
+            "owner_faction_id": 3
+        }
+    ]
+}

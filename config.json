@@ -1,0 +1,76 @@
+{
+    "audio": {
+        "master_volume": 100,
+        "bgm_volume": 64
+    },
+    "economy": {
+        "panopticon_tithe_base_pct": 0.20,
+        "panopticon_tithe_max_pct": 0.50,
+        "recruit_cost": 450,
+        "roster_heal_cost": 150,
+        "build_resource_item_id": 1,
+        "diplomacy_resource_item_id": 1,
+        "graft_resource_item_id": 1,
+        "rations_item_id": 4,
+        "salvage_item_id": 3,
+        "hazard_dmg_item_id": 5,
+        "hazard_stress_item_id": 6
+    },
+    "stress": {
+        "threshold_cascade": 100,
+        "deaths_door_penalty": 25
+    },
+    "affinity": {
+        "damage_bonus_bonded_pct": 15,
+        "friction_multiplier_resentful": 2
+    },
+    "combat": {
+        "combat_slots": 4,
+        "skills_per_unit": 4,
+        "crit_dmg_mult": 1.5,
+        "mutilation_chance_pct": 40,
+        "retreat_chance_pct": 70,
+        "impetus_momentum_cost": 30,
+        "default_enemy_skill_id": 1
+    },
+    "power": {
+        "enabled": 1,
+        "max_power": 100,
+        "overload_acc_penalty": 40,
+        "label": "Reactor Load",
+        "unit": "MW"
+    },
+    "mandates": {
+        "trigger_mode": 1,
+        "chance_pct": 100,
+        "max_active": 1,
+        "label": "DECREE"
+    },
+    "campaign": {
+        "starting_credits": 1000,
+        "starting_iron": 15,
+        "starting_fuel": 10,
+        "win_condition_shares": 100,
+        "audit_cycle_length": 4,
+        "starting_audit_quota": 1500,
+        "audit_growth_pct": 25,
+        "audit_default_surcharge_pct": 20,
+        "win_equity_id": 1,
+        "finale_enemy_category": 4
+    },
+    "features": {
+        "exchange": 1,
+        "diplomacy": 1,
+        "cybernetics": 1,
+        "drills": 1,
+        "reliquaries": 1,
+        "outposts": 1,
+        "audit": 1,
+        "buyout": 1
+    },
+    "ui": {
+        "mission_types": ["Extermination", "Assassination", "Salvage Run", "Corporate Sabotage"],
+        "rarity_tags": ["Common", "Uncommon", "Rare", "Very Rare", "HOLY", "UNHOLY"],
+        "panopticon_tags": ["OFF-GRID (0% Tax)", "FUZZY (20% Tax)", "AUDITED (50% Tax)"]
+    }
+}

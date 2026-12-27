@@ -1,0 +1,19 @@
+{
+    "friction": [
+        { "class_a": 3, "class_b": 7, "momentum_pen": 30, "bark": "The Purifier glares at the Freebooter. Holy fire demands clean hands." },
+        { "class_a": 5, "class_b": 12, "momentum_pen": 25, "bark": "The Zealot screams scripture while the Envoy calculates margins. Faith and profit do not mix." },
+        { "class_a": 11, "class_b": 9, "momentum_pen": 35, "bark": "The Field Surgeon tries to clean the wounds. The Penitent violently refuses." },
+        { "class_a": 2, "class_b": 4, "momentum_pen": 20, "bark": "The Void-Stalker demands absolute silence. The Reaver's armor grinds endlessly." },
+        { "class_a": 8, "class_b": 3, "momentum_pen": 25, "bark": "The hounds whimper as the Purifier ignites the promethium. Instinct fears the flame." },
+        { "class_a": 6, "class_b": 7, "momentum_pen": 30, "bark": "The Inquisitor clutches the holy texts, refusing to stand near the Freebooter." },
+        { "class_a": 12, "class_b": 1, "momentum_pen": 20, "bark": "The Envoy attempts to negotiate. The Hull-Breaker tightens their grip on the mace." },
+        { "class_a": 10, "class_b": 11, "momentum_pen": 25, "bark": "The Rail-Gunner cleans their rifle in disgust at the Penitent's self-mutilation." },
+        { "class_a": 4, "class_b": 7, "momentum_pen": 35, "bark": "The Reaver demands a shield-wall. The Freebooter slips into the shadows." },
+        { "class_a": 9, "class_b": 5, "momentum_pen": 30, "bark": "The Field Surgeon begs for caution. The Zealot begs for martyrdom." },
+        { "class_a": 2, "class_b": 12, "momentum_pen": 20, "bark": "The Void-Stalker tracks the prey. The Envoy won't stop talking." },
+        { "class_a": 8, "class_b": 11, "momentum_pen": 25, "bark": "The scent of the Penitent's open veins drives the mastiffs into a frenzy." },
+        { "class_a": 3, "class_b": 6, "momentum_pen": 20, "bark": "Orthodoxy meets radicalism. The Purifier and the Inquisitor argue over scripture." },
+        { "class_a": 5, "class_b": 11, "momentum_pen": 30, "bark": "The Zealot inflicts pain outward. The Penitent inflicts it inward. Both view the other as heretical." },
+        { "class_a": 1, "class_b": 10, "momentum_pen": 15, "bark": "The Hull-Breaker sneers at the Rail-Gunner for fighting from afar." }
+    ]
+}

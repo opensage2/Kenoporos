@@ -1,0 +1,454 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "prompt": "A crumbling stone archway groans directly overhead!",
+      "fail_hull_damage": 8,
+      "fail_stress": 0,
+      "fail_momentum": 0,
+      "bypass_faction_id": 1,
+      "bypass_prompt": "The Hull-Breaker shoulders the falling lintel, holding it long enough for the squad to sprint clear."
+    },
+    {
+      "id": 2,
+      "prompt": "A landslide of rusted scrap and shattered masonry thunders down the slope!",
+      "fail_hull_damage": 10,
+      "fail_stress": 0,
+      "fail_momentum": 0,
+      "bypass_faction_id": 1,
+      "bypass_prompt": "The Hull-Breaker plants their feet and cleaves a path through the tumbling debris."
+    },
+    {
+      "id": 3,
+      "prompt": "A jammed iron portcullis seals the only route forward!",
+      "fail_hull_damage": 4,
+      "fail_stress": 0,
+      "fail_momentum": 15,
+      "bypass_faction_id": 1,
+      "bypass_prompt": "The Hull-Breaker wrenches the corroded winch gears back into alignment by brute force."
+    },
+    {
+      "id": 4,
+      "prompt": "A heavy iron barrier slams shut behind a pressure-plate snare!",
+      "fail_hull_damage": 5,
+      "fail_stress": 0,
+      "fail_momentum": 20,
+      "bypass_faction_id": 1,
+      "bypass_prompt": "The Hull-Breaker wedges their shoulders beneath the frame, holding the gate open."
+    },
+    {
+      "id": 5,
+      "prompt": "Concealed stalkers loose a volley of flechettes from the high ground!",
+      "fail_hull_damage": 7,
+      "fail_stress": 0,
+      "fail_momentum": 10,
+      "bypass_faction_id": 2,
+      "bypass_prompt": "The Void-Stalker spots the glint of optics in the dark and pulls the squad into cover."
+    },
+    {
+      "id": 6,
+      "prompt": "A nest of void-vermin erupts from a cracked fissure in the earth!",
+      "fail_hull_damage": 6,
+      "fail_stress": 0,
+      "fail_momentum": 0,
+      "bypass_faction_id": 2,
+      "bypass_prompt": "The Void-Stalker tracks the brood-mother and drops it before the swarm can scatter."
+    },
+    {
+      "id": 7,
+      "prompt": "A flickering distress flare tries to lure the squad into a kill-zone!",
+      "fail_hull_damage": 0,
+      "fail_stress": 0,
+      "fail_momentum": 25,
+      "bypass_faction_id": 2,
+      "bypass_prompt": "The Void-Stalker recognizes the hunter's snare and guides the squad around the ambush."
+    },
+    {
+      "id": 8,
+      "prompt": "Echoing footsteps in the fog mimic an advancing host, sowing confusion!",
+      "fail_hull_damage": 0,
+      "fail_stress": 10,
+      "fail_momentum": 15,
+      "bypass_faction_id": 2,
+      "bypass_prompt": "The Void-Stalker reads the dust trails and confirms the route is empty."
+    },
+    {
+      "id": 9,
+      "prompt": "A carpet of old Imperial plasma-mines blocks the narrow crossing!",
+      "fail_hull_damage": 9,
+      "fail_stress": 0,
+      "fail_momentum": 0,
+      "bypass_faction_id": 3,
+      "bypass_prompt": "The Purifier broadcasts defusal-canticles, neutralizing the mines one by one."
+    },
+    {
+      "id": 10,
+      "prompt": "Corrosive bile rains from an overhanging wreck, eating through boots and armor!",
+      "fail_hull_damage": 7,
+      "fail_stress": 0,
+      "fail_momentum": 0,
+      "bypass_faction_id": 3,
+      "bypass_prompt": "The Purifier cauterizes the ruptured ducts above with a sweeping burst of holy fire."
+    },
+    {
+      "id": 11,
+      "prompt": "Luminous toxic sludge pools across the sunken trail ahead!",
+      "fail_hull_damage": 5,
+      "fail_stress": 15,
+      "fail_momentum": 0,
+      "bypass_faction_id": 3,
+      "bypass_prompt": "The Purifier burns away the volatile crust with specialized incendiary rites."
+    },
+    {
+      "id": 12,
+      "prompt": "Fungal tendrils lash out from the surrounding ruins, trying to ensnare the vanguard!",
+      "fail_hull_damage": 4,
+      "fail_stress": 0,
+      "fail_momentum": 20,
+      "bypass_faction_id": 3,
+      "bypass_prompt": "The Purifier scorches the growth to ash before it can close the path."
+    },
+    {
+      "id": 13,
+      "prompt": "A mob of Bannerless scavengers charges down the ridge with iron pikes!",
+      "fail_hull_damage": 7,
+      "fail_stress": 10,
+      "fail_momentum": 0,
+      "bypass_faction_id": 4,
+      "bypass_prompt": "The Reaver locks shields at the choke point, breaking their charge cold."
+    },
+    {
+      "id": 14,
+      "prompt": "A ruptured steam conduit blasts scalding shrapnel across the path!",
+      "fail_hull_damage": 8,
+      "fail_stress": 0,
+      "fail_momentum": 0,
+      "bypass_faction_id": 4,
+      "bypass_prompt": "The Reaver braces a heavy iron plate over the breach until the squad passes."
+    },
+    {
+      "id": 15,
+      "prompt": "A sudden sinkhole vent threatens to drag the rearguard into a chasm!",
+      "fail_hull_damage": 6,
+      "fail_stress": 0,
+      "fail_momentum": 15,
+      "bypass_faction_id": 4,
+      "bypass_prompt": "The Reaver anchors the line with their own weight, hauling everyone to safety."
+    },
+    {
+      "id": 16,
+      "prompt": "Frenzied, starving serfs rush the squad in the dark, clawing for rations!",
+      "fail_hull_damage": 0,
+      "fail_stress": 15,
+      "fail_momentum": 15,
+      "bypass_faction_id": 4,
+      "bypass_prompt": "The Reaver holds the line, driving the desperate mob back without breaking stride."
+    },
+    {
+      "id": 17,
+      "prompt": "Bitter arguments erupt in the ranks over the bleakness of the march!",
+      "fail_hull_damage": 0,
+      "fail_stress": 0,
+      "fail_momentum": 25,
+      "bypass_faction_id": 5,
+      "bypass_prompt": "The Zealot silences the dissent with a thunderous oath of righteous fury."
+    },
+    {
+      "id": 18,
+      "prompt": "A wave of suffocating dread washes through the dark expanse!",
+      "fail_hull_damage": 0,
+      "fail_stress": 20,
+      "fail_momentum": 0,
+      "bypass_faction_id": 5,
+      "bypass_prompt": "The Zealot preaches a fiery litany, turning their fear into fanatic resolve."
+    },
+    {
+      "id": 19,
+      "prompt": "An eldritch obelisk along the trail whispers promises of power!",
+      "fail_hull_damage": 0,
+      "fail_stress": 25,
+      "fail_momentum": 0,
+      "bypass_faction_id": 5,
+      "bypass_prompt": "The Zealot shatters the whispering stone before anyone can heed its call."
+    },
+    {
+      "id": 20,
+      "prompt": "A shrine to a forbidden god hums with dark energy beside the road!",
+      "fail_hull_damage": 0,
+      "fail_stress": 15,
+      "fail_momentum": 10,
+      "bypass_faction_id": 5,
+      "bypass_prompt": "The Zealot topples the idol, breaking its oppressive hold on the squad."
+    },
+    {
+      "id": 21,
+      "prompt": "Spectral apparitions manifest along the path, wailing in agony!",
+      "fail_hull_damage": 0,
+      "fail_stress": 20,
+      "fail_momentum": 0,
+      "bypass_faction_id": 6,
+      "bypass_prompt": "The Inquisitor commands the spirits to disperse with divine authority."
+    },
+    {
+      "id": 22,
+      "prompt": "A warped gravity-chime distorts the squad's sense of time and direction!",
+      "fail_hull_damage": 0,
+      "fail_stress": 15,
+      "fail_momentum": 0,
+      "bypass_faction_id": 6,
+      "bypass_prompt": "The Inquisitor recites the litany of hours, grounding the squad's sanity."
+    },
+    {
+      "id": 23,
+      "prompt": "The surrounding stone begins to weep a foul, hallucination-inducing ichor!",
+      "fail_hull_damage": 0,
+      "fail_stress": 25,
+      "fail_momentum": 0,
+      "bypass_faction_id": 6,
+      "bypass_prompt": "The Inquisitor blesses the threshold, burning away the phantom stains."
+    },
+    {
+      "id": 24,
+      "prompt": "A psychic echo forces the squad to relive their worst failures!",
+      "fail_hull_damage": 0,
+      "fail_stress": 20,
+      "fail_momentum": 0,
+      "bypass_faction_id": 6,
+      "bypass_prompt": "The Inquisitor leads a brief benediction, banishing the creeping guilt."
+    },
+    {
+      "id": 25,
+      "prompt": "An optic-tripwire alarm from a Ducal outpost spans the pass!",
+      "fail_hull_damage": 4,
+      "fail_stress": 0,
+      "fail_momentum": 15,
+      "bypass_faction_id": 7,
+      "bypass_prompt": "The Freebooter ghosts under the beam and silently clips the relay wire."
+    },
+    {
+      "id": 26,
+      "prompt": "A smuggler's dead-drop crate in the path is rigged with a shrapnel charge!",
+      "fail_hull_damage": 6,
+      "fail_stress": 0,
+      "fail_momentum": 0,
+      "bypass_faction_id": 7,
+      "bypass_prompt": "The Freebooter smoothly disarms the detonator before it can trigger."
+    },
+    {
+      "id": 27,
+      "prompt": "An automated checkpoint barrier locks down the crossing!",
+      "fail_hull_damage": 0,
+      "fail_stress": 0,
+      "fail_momentum": 25,
+      "bypass_faction_id": 7,
+      "bypass_prompt": "The Freebooter hotwires the access panel, cycling the gate open."
+    },
+    {
+      "id": 28,
+      "prompt": "A rusted iron grate is seized shut, blocking the shortcut!",
+      "fail_hull_damage": 0,
+      "fail_stress": 0,
+      "fail_momentum": 20,
+      "bypass_faction_id": 7,
+      "bypass_prompt": "The Freebooter deftly picks the corroded tumbler mechanism."
+    },
+    {
+      "id": 29,
+      "prompt": "Feral cyber-hounds stalk out of the shadows, baring steel fangs!",
+      "fail_hull_damage": 7,
+      "fail_stress": 0,
+      "fail_momentum": 0,
+      "bypass_faction_id": 8,
+      "bypass_prompt": "The Mastiff-Handler asserts absolute dominance, bringing the pack to heel."
+    },
+    {
+      "id": 30,
+      "prompt": "Swarms of void-rats pour out of a collapsed drainage culvert!",
+      "fail_hull_damage": 0,
+      "fail_stress": 0,
+      "fail_momentum": 20,
+      "bypass_faction_id": 8,
+      "bypass_prompt": "The Mastiff-Handler looses their beasts to scatter the vermin."
+    },
+    {
+      "id": 31,
+      "prompt": "A faint rasp of breathing hints at an unseen stalker trailing the party!",
+      "fail_hull_damage": 0,
+      "fail_stress": 15,
+      "fail_momentum": 0,
+      "bypass_faction_id": 8,
+      "bypass_prompt": "The Mastiff-Handler's pack catches the scent and drives the lurker into flight."
+    },
+    {
+      "id": 32,
+      "prompt": "Burrowing parasites erupt from the cracked ground beneath your boots!",
+      "fail_hull_damage": 6,
+      "fail_stress": 0,
+      "fail_momentum": 0,
+      "bypass_faction_id": 8,
+      "bypass_prompt": "The Mastiff-Handler's hounds pinpoint the burrows, crushing them before they strike."
+    },
+    {
+      "id": 33,
+      "prompt": "Toxic spores from a blighted ruin billow across the path!",
+      "fail_hull_damage": 0,
+      "fail_stress": 20,
+      "fail_momentum": 0,
+      "bypass_faction_id": 9,
+      "bypass_prompt": "The Field Surgeon distributes neutralizing inhalants, clearing the squad's lungs."
+    },
+    {
+      "id": 34,
+      "prompt": "A localized blight-leak seeps from a cracked containment drum!",
+      "fail_hull_damage": 0,
+      "fail_stress": 15,
+      "fail_momentum": 15,
+      "bypass_faction_id": 9,
+      "bypass_prompt": "The Field Surgeon administers purging-stims, shielding the party as they cross."
+    },
+    {
+      "id": 35,
+      "prompt": "The only water cistern along the route is fouled with a necrotic pathogen!",
+      "fail_hull_damage": 0,
+      "fail_stress": 20,
+      "fail_momentum": 0,
+      "bypass_faction_id": 9,
+      "bypass_prompt": "The Field Surgeon purifies the water with alchemical salts, saving the squad."
+    },
+    {
+      "id": 36,
+      "prompt": "A sudden fever sweeps through the ranks from the damp, stagnant air!",
+      "fail_hull_damage": 0,
+      "fail_stress": 15,
+      "fail_momentum": 10,
+      "bypass_faction_id": 9,
+      "bypass_prompt": "The Field Surgeon brews a bitter tonic that breaks the fever on the march."
+    },
+    {
+      "id": 37,
+      "prompt": "An automated defense turret locks its targeting beam on the squad!",
+      "fail_hull_damage": 9,
+      "fail_stress": 0,
+      "fail_momentum": 0,
+      "bypass_faction_id": 10,
+      "bypass_prompt": "The Rail-Gunner fires a snap-shot, shattering the turret's optic lens."
+    },
+    {
+      "id": 38,
+      "prompt": "An unexploded ordnance shell lies primed in the rubble ahead!",
+      "fail_hull_damage": 10,
+      "fail_stress": 0,
+      "fail_momentum": 0,
+      "bypass_faction_id": 10,
+      "bypass_prompt": "The Rail-Gunner detonates the warhead cleanly from a safe distance."
+    },
+    {
+      "id": 39,
+      "prompt": "A marksman's glint flashes from an upper ridge, pinning the squad down!",
+      "fail_hull_damage": 0,
+      "fail_stress": 0,
+      "fail_momentum": 25,
+      "bypass_faction_id": 10,
+      "bypass_prompt": "The Rail-Gunner answers with a pinpoint counter-shot, silencing the perch."
+    },
+    {
+      "id": 40,
+      "prompt": "A cluster of unstable gas canisters hisses beside a sparking conduit!",
+      "fail_hull_damage": 8,
+      "fail_stress": 0,
+      "fail_momentum": 0,
+      "bypass_faction_id": 10,
+      "bypass_prompt": "The Rail-Gunner vents the canisters from afar before the squad advances."
+    },
+    {
+      "id": 41,
+      "prompt": "A ruptured plasma-pipe floods the pass with searing heat!",
+      "fail_hull_damage": 7,
+      "fail_stress": 10,
+      "fail_momentum": 0,
+      "bypass_faction_id": 11,
+      "bypass_prompt": "The Penitent wades willingly into the scorch-zone to crank the shutoff valve."
+    },
+    {
+      "id": 42,
+      "prompt": "A cryo-leak coats the narrow bridge in flesh-freezing frost!",
+      "fail_hull_damage": 5,
+      "fail_stress": 0,
+      "fail_momentum": 15,
+      "bypass_faction_id": 11,
+      "bypass_prompt": "The Penitent endures the freezing agony bare-handed to seal the manifold."
+    },
+    {
+      "id": 43,
+      "prompt": "A resonant pain-emitter from a ruined sentry post wracks the squad!",
+      "fail_hull_damage": 0,
+      "fail_stress": 25,
+      "fail_momentum": 0,
+      "bypass_faction_id": 11,
+      "bypass_prompt": "The Penitent steps into the beam, absorbing the feedback to shield the others."
+    },
+    {
+      "id": 44,
+      "prompt": "An ancient blood-lock seals the waygate, demanding a toll of suffering!",
+      "fail_hull_damage": 4,
+      "fail_stress": 15,
+      "fail_momentum": 0,
+      "bypass_faction_id": 11,
+      "bypass_prompt": "The Penitent calmly slices their palm, feeding the lock without flinching."
+    },
+    {
+      "id": 45,
+      "prompt": "An automated sentry-post blares a deafening lockdown siren!",
+      "fail_hull_damage": 0,
+      "fail_stress": 15,
+      "fail_momentum": 15,
+      "bypass_faction_id": 12,
+      "bypass_prompt": "The Envoy keys in old Chancery clearance codes, silencing the alarm."
+    },
+    {
+      "id": 46,
+      "prompt": "Imperial toll-wardens block the archway, demanding an exorbitant tariff!",
+      "fail_hull_damage": 0,
+      "fail_stress": 0,
+      "fail_momentum": 25,
+      "bypass_faction_id": 12,
+      "bypass_prompt": "The Envoy produces a forged writ of exemption, waving the squad through."
+    },
+    {
+      "id": 47,
+      "prompt": "A rival Ducal patrol corners the squad at a crossroads!",
+      "fail_hull_damage": 0,
+      "fail_stress": 15,
+      "fail_momentum": 20,
+      "bypass_faction_id": 12,
+      "bypass_prompt": "The Envoy negotiates a swift parley, securing uncontested passage."
+    },
+    {
+      "id": 48,
+      "prompt": "Mercenary toll-collectors demand tribute to cross their makeshift bridge!",
+      "fail_hull_damage": 0,
+      "fail_stress": 0,
+      "fail_momentum": 25,
+      "bypass_faction_id": 12,
+      "bypass_prompt": "The Envoy talks circles around their captain, haggling the toll to zero."
+    },
+    {
+      "id": 49,
+      "prompt": "A labyrinth of collapsed paths forces the squad into a grueling backtrack.",
+      "fail_hull_damage": 0,
+      "fail_stress": 0,
+      "fail_momentum": 25,
+      "bypass_faction_id": 0,
+      "bypass_prompt": ""
+    },
+    {
+      "id": 50,
+      "prompt": "A massive rusted frame snaps free and crashes across the trail!",
+      "fail_hull_damage": 12,
+      "fail_stress": 0,
+      "fail_momentum": 0,
+      "bypass_faction_id": 0,
+      "bypass_prompt": ""
+    }
+  ]
+}

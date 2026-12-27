@@ -1,0 +1,52 @@
+{
+    "dynasties": [
+        {
+            "id": 1,
+            "name": "House Morosini",
+            "starting_relation": 0,
+            "merged_with": 0
+        },
+        {
+            "id": 2,
+            "name": "The Ostmark Margraviate",
+            "starting_relation": 10,
+            "merged_with": 0
+        },
+        {
+            "id": 3,
+            "name": "The Palatine Chancery",
+            "starting_relation": -10,
+            "merged_with": 0
+        },
+        {
+            "id": 4,
+            "name": "The Chapter of Saint-Lazarus",
+            "starting_relation": 0,
+            "merged_with": 0
+        },
+        {
+            "id": 5,
+            "name": "The Hansa of the Salt-Roads",
+            "starting_relation": 5,
+            "merged_with": 0
+        },
+        {
+            "id": 6,
+            "name": "The Giro-Bank of Oros",
+            "starting_relation": 0,
+            "merged_with": 0
+        },
+        {
+            "id": 7,
+            "name": "The Iron-Masters of Bergmark",
+            "starting_relation": 5,
+            "merged_with": 0
+        },
+        {
+            "id": 8,
+            "name": "House Falkenstein",
+            "starting_relation": -5,
+            "merged_with": 0
+        }
+    ]
+}

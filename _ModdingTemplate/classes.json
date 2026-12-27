@@ -1,0 +1,20 @@
+{
+    "_COMMENT_1": "ID must be a unique integer (or switch to string IDs for better compatibility).",
+    "_COMMENT_2": "Omit any stat you do not want to overwrite; the engine will keep the base game's value.",
+    "classes": [
+        {
+            "id": 99,
+            "name": "Template Class",
+            "base_health": 35,
+            "_COMMENT_3": "spd determines turn order in EXPED_COMBAT_TURN_CALC",
+            "spd": 5,
+            "acc": 90,
+            "dodge": 10,
+            "crit": 5,
+            "min_dmg": 4,
+            "max_dmg": 8,
+            "_COMMENT_4": "Skills array references the IDs in skills.json. Max 6.",
+            "skills": [1, 2, 3, 4, 0, 0]
+        }
+    ]
+}

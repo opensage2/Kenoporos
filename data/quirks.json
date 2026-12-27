@@ -1,0 +1,123 @@
+{
+  "positive_quirks": [
+    {
+      "id": 1,
+      "name": "Reckless Bravado",
+      "bonus_damage": 5,
+      "bonus_hp": -4
+    },
+    {
+      "id": 2,
+      "name": "Hyper-Cautious",
+      "bonus_damage": -3,
+      "bonus_hp": 10
+    },
+    {
+      "id": 3,
+      "name": "Blood-Drunk",
+      "bonus_damage": 8,
+      "bonus_hp": -8
+    },
+    {
+      "id": 4,
+      "name": "Trench-Paranoia",
+      "bonus_damage": -2,
+      "bonus_hp": 8
+    },
+    {
+      "id": 5,
+      "name": "Martyr's Complex",
+      "bonus_damage": 4,
+      "bonus_hp": -3
+    },
+    {
+      "id": 6,
+      "name": "Corner-Rat",
+      "bonus_damage": -1,
+      "bonus_hp": 6
+    },
+    {
+      "id": 7,
+      "name": "Death-Wish",
+      "bonus_damage": 7,
+      "bonus_hp": -6
+    },
+    {
+      "id": 8,
+      "name": "Adrenaline Junkie",
+      "bonus_damage": 3,
+      "bonus_hp": -2
+    },
+    {
+      "id": 9,
+      "name": "Tunnel-Vision",
+      "bonus_damage": 2,
+      "bonus_hp": -1
+    },
+    {
+      "id": 10,
+      "name": "Void-Hardened",
+      "bonus_damage": 1,
+      "bonus_hp": 4
+    },
+    {
+      "id": 11,
+      "name": "Void-Fervor",
+      "bonus_damage": 0,
+      "bonus_hp": 0,
+      "starting_fervor": 20
+    }
+  ],
+  "negative_quirks": [
+    {
+      "id": 1,
+      "name": "Shell-Shocked",
+      "stress_multiplier": 3
+    },
+    {
+      "id": 2,
+      "name": "Claustrophobic",
+      "stress_multiplier": 2
+    },
+    {
+      "id": 3,
+      "name": "Survivor's Guilt",
+      "stress_multiplier": 3
+    },
+    {
+      "id": 4,
+      "name": "Shadow-Spooked",
+      "stress_multiplier": 2
+    },
+    {
+      "id": 5,
+      "name": "Defeatist",
+      "stress_multiplier": 2
+    },
+    {
+      "id": 6,
+      "name": "Hopeless",
+      "stress_multiplier": 3
+    },
+    {
+      "id": 7,
+      "name": "Hyper-Vigilant",
+      "stress_multiplier": 2
+    },
+    {
+      "id": 8,
+      "name": "Void-Madness",
+      "stress_multiplier": 4
+    },
+    {
+      "id": 9,
+      "name": "God-Fearing",
+      "stress_multiplier": 3
+    },
+    {
+      "id": 10,
+      "name": "Panicked",
+      "stress_multiplier": 2
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+    "camp_skills": [
+        { "class_id": 1, "name": "Anoint Lamellar", "cost": 3, "type": 1, "amount": 5, "target": 0 },
+        { "class_id": 2, "name": "Scout the Perimeter", "cost": 3, "type": 1, "amount": 4, "target": 1 },
+        { "class_id": 3, "name": "Incense Ritual", "cost": 2, "type": 4, "amount": 20, "target": 1 },
+        { "class_id": 4, "name": "Sharpen Great-Axe", "cost": 3, "type": 1, "amount": 6, "target": 0 },
+        { "class_id": 5, "name": "Zealous Sermon", "cost": 2, "type": 4, "amount": 25, "target": 1 },
+        { "class_id": 6, "name": "Anoint Wounds", "cost": 2, "type": 2, "amount": 15, "target": 1 },
+        { "class_id": 7, "name": "Rig Perimeter Traps", "cost": 1, "type": 1, "amount": 3, "target": 1 },
+        { "class_id": 8, "name": "Feed the Hounds", "cost": 2, "type": 1, "amount": 4, "target": 1 },
+        { "class_id": 9, "name": "Triage Surgery", "cost": 3, "type": 2, "amount": 30, "target": 1 },
+        { "class_id": 10, "name": "Calibrate Munitions", "cost": 3, "type": 1, "amount": 6, "target": 0 },
+        { "class_id": 11, "name": "Flagellation", "cost": 1, "type": 4, "amount": 40, "target": 0 },
+        { "class_id": 12, "name": "Audit the Ledger", "cost": 1, "type": 4, "amount": 15, "target": 1 }
+    ]
+}

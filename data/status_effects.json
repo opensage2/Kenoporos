@@ -1,0 +1,111 @@
+{
+  "status_effects": [
+    {
+      "id": 1,
+      "name": "Bleed",
+      "dot_hp": 1,
+      "resist_type": 1
+    },
+    {
+      "id": 2,
+      "name": "Corrosion",
+      "dot_hp": 1,
+      "resist_type": 2
+    },
+    {
+      "id": 3,
+      "name": "Stunned",
+      "is_stun": 1,
+      "resist_type": 3
+    },
+    {
+      "id": 4,
+      "name": "Sundered",
+      "armor_shred": 20,
+      "resist_type": 0
+    },
+    {
+      "id": 5,
+      "name": "Aegis",
+      "is_aegis": 1,
+      "resist_type": 0
+    },
+    {
+      "id": 6,
+      "name": "Riposte",
+      "is_riposte": 1,
+      "resist_type": 0
+    },
+    {
+      "id": 7,
+      "name": "Blood Frenzy",
+      "is_blood_frenzy": 1,
+      "resist_type": 0
+    },
+    {
+      "id": 8,
+      "name": "Overclocked",
+      "is_overclocked": 1,
+      "spd_mod": 2,
+      "resist_type": 0
+    },
+    {
+      "id": 9,
+      "name": "Telemetry Tag",
+      "telemetry_leech": 15,
+      "resist_type": 0
+    },
+    {
+      "id": 10,
+      "name": "Magnetized",
+      "is_magnetized": 1,
+      "resist_type": 4
+    },
+    {
+      "id": 11,
+      "name": "Superconductive",
+      "is_superconductive": 1,
+      "resist_type": 0
+    },
+    {
+      "id": 12,
+      "name": "Gyro-Locked",
+      "gyroscopic_lock": 1,
+      "resist_type": 0
+    },
+    {
+      "id": 13,
+      "name": "Suppressed",
+      "spd_mod": -3,
+      "dodge_mod": -10,
+      "resist_type": 0
+    },
+    {
+      "id": 14,
+      "name": "Paranoia",
+      "paranoia": 1,
+      "dot_stress": 4,
+      "resist_type": 0
+    },
+    {
+      "id": 15,
+      "name": "Lacerated",
+      "dot_hp": 3,
+      "is_laceration": 1,
+      "resist_type": 1
+    },
+    {
+      "id": 16,
+      "name": "Overwatch",
+      "is_overwatch": 1,
+      "resist_type": 0
+    },
+    {
+      "id": 17,
+      "name": "Excommunicated",
+      "excommunicated": 1,
+      "dot_stress": 3,
+      "resist_type": 0
+    }
+  ]
+}

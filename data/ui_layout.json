@@ -1,0 +1,42 @@
+{
+    
+    "panels": [
+        {
+            "id": "uplink",
+            "title": "\u001b[1;35m══╡ C H R O N I C L E ╞══",
+            "column": 0,
+            "priority": 1,
+            "min_height": 10,
+            "fill_remaining": false
+        },
+        {
+            "id": "matrix",
+            "title": "\u001b[37mCHARTER DESK",
+            "column": 0,
+            "priority": 2,
+            "min_height": 10,
+            "fill_remaining": true
+        },
+        {
+            "id": "ledger",
+            "title": "\u001b[1;36m══╡ L E D G E R ╞══",
+            "column": 1,
+            "priority": 1,
+            "min_height": 17,
+            "fill_remaining": false
+        },
+        {
+            "id": "vanguard",
+            "title": "\u001b[1;35m══╡ V A N G U A R D ╞══",
+            "column": 1,
+            "priority": 2,
+            "min_height": 10,
+            "fill_remaining": true
+        }
+    ],
+
+    "ui_elements": [
+        { "id": "btn_embark", "x": 1000, "y": 600, "w": 200, "h": 50, "texture": "button.png", "text": "EMBARK" },
+        { "id": "panel_roster", "x": 50, "y": 50, "w": 400, "h": 600, "texture": "panel_bg.png" }
+    ]
+}

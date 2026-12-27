@@ -1,0 +1,10 @@
+{
+    "virtues": [
+        { "id": 1, "name": "Zealous",     "dmg_mod_percent": 25, "dodge_mod": 0,  "spd_mod": 2 },
+        { "id": 2, "name": "Unyielding",  "dmg_mod_percent": 0,  "dodge_mod": 20, "spd_mod": 0 },
+        { "id": 3, "name": "Illuminated", "dmg_mod_percent": 10, "dodge_mod": 10, "spd_mod": 4 },
+        { "id": 4, "name": "Merciless",   "dmg_mod_percent": 40, "dodge_mod": -5, "spd_mod": 1 },
+        { "id": 5, "name": "Steadfast",   "dmg_mod_percent": 5,  "dodge_mod": 25, "spd_mod": -1 },
+        { "id": 6, "name": "Vengeful",    "dmg_mod_percent": 20, "dodge_mod": 5,  "spd_mod": 3 }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "drills": [
+        { "id": 1,  "name": "Marksmanship: Apprentice (+6 ACC, +3 CRIT)",  "description": "Basic guild rangefinding and breath control.", "cost_cr": 200, "cost_intel": 1, "hp_mod": 0,  "dmg_mod": 0, "acc_mod": 6,  "crit_mod": 3,  "dodge_mod": 0,  "spd_mod": 0 },
+        { "id": 2,  "name": "Marksmanship: Journeyman (+10 ACC, +6 CRIT)", "description": "Guarded sight-alignment and recoil litanies.", "cost_cr": 450, "cost_intel": 2, "hp_mod": 0,  "dmg_mod": 0, "acc_mod": 10, "crit_mod": 6,  "dodge_mod": 0,  "spd_mod": 0 },
+        { "id": 3,  "name": "Marksmanship: Master (+14 ACC, +10 CRIT)",    "description": "Closed-order ballistic secrets of the senior guild.", "cost_cr": 850, "cost_intel": 3, "hp_mod": 0,  "dmg_mod": 0, "acc_mod": 14, "crit_mod": 10, "dodge_mod": 0,  "spd_mod": 0 },
+
+        { "id": 4,  "name": "Close-Quarters: Apprentice (+1 DMG, +4 HP)",  "description": "Standard levy pike-and-blade footing.", "cost_cr": 200, "cost_intel": 1, "hp_mod": 4,  "dmg_mod": 1, "acc_mod": 0,  "crit_mod": 0,  "dodge_mod": 0,  "spd_mod": 0 },
+        { "id": 5,  "name": "Close-Quarters: Journeyman (+2 DMG, +8 HP)",  "description": "Guild-taught breach geometry and armor-gap strikes.", "cost_cr": 450, "cost_intel": 2, "hp_mod": 8,  "dmg_mod": 2, "acc_mod": 0,  "crit_mod": 0,  "dodge_mod": 0,  "spd_mod": 0 },
+        { "id": 6,  "name": "Close-Quarters: Master (+4 DMG, +12 HP)",     "description": "Sworn-master killing strokes reserved for retainers.", "cost_cr": 850, "cost_intel": 3, "hp_mod": 12, "dmg_mod": 4, "acc_mod": 0,  "crit_mod": 0,  "dodge_mod": 0,  "spd_mod": 0 },
+
+        { "id": 7,  "name": "Endurance: Apprentice (+10 HP)",              "description": "Forced-march conditioning for raw recruits.", "cost_cr": 200, "cost_intel": 1, "hp_mod": 10, "dmg_mod": 0, "acc_mod": 0,  "crit_mod": 0,  "dodge_mod": 0,  "spd_mod": 0 },
+        { "id": 8,  "name": "Endurance: Journeyman (+18 HP)",              "description": "Alchemical breath-control for toxic trenches.", "cost_cr": 450, "cost_intel": 2, "hp_mod": 18, "dmg_mod": 0, "acc_mod": 0,  "crit_mod": 0,  "dodge_mod": 0,  "spd_mod": 0 },
+        { "id": 9,  "name": "Endurance: Master (+28 HP)",                  "description": "Monastic pain-suppression and iron-lung discipline.", "cost_cr": 850, "cost_intel": 3, "hp_mod": 28, "dmg_mod": 0, "acc_mod": 0,  "crit_mod": 0,  "dodge_mod": 0,  "spd_mod": 0 },
+
+        { "id": 10, "name": "Footwork: Apprentice (+1 SPD, +6 DDG)",       "description": "Basic rubble-stepping and cover drills.", "cost_cr": 200, "cost_intel": 1, "hp_mod": 0,  "dmg_mod": 0, "acc_mod": 0,  "crit_mod": 0,  "dodge_mod": 6,  "spd_mod": 1 },
+        { "id": 11, "name": "Footwork: Journeyman (+2 SPD, +10 DDG)",      "description": "Low-profile skirmishing and flank-shifting.", "cost_cr": 450, "cost_intel": 2, "hp_mod": 0,  "dmg_mod": 0, "acc_mod": 0,  "crit_mod": 0,  "dodge_mod": 10, "spd_mod": 2 },
+        { "id": 12, "name": "Footwork: Master (+3 SPD, +15 DDG)",          "description": "Closely guarded outrider evasion doctrine.", "cost_cr": 850, "cost_intel": 3, "hp_mod": 0,  "dmg_mod": 0, "acc_mod": 0,  "crit_mod": 0,  "dodge_mod": 15, "spd_mod": 3 }
+    ]
+}

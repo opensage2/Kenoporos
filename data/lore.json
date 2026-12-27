@@ -1,0 +1,49 @@
+{
+  "briefing_pages": [
+    [
+      "THE CHARTER & THE AUDIT",
+      "- You command an independent frontier charter operating out of a factorium, a planetary surface encampment.",
+      "- Draft indentures, equip them, and sweep Outland sectors for salvage and credits.",
+      "- Every four runs, the Panopticon collects your Audit Quota in credits.",
+      "- Defaulting triggers a hostile liquidation, while buying out the sector wins sovereignty."
+    ],
+    [
+      "COMBAT, RANKS & MOMENTUM",
+      "- Unit Speed determines turn order, and every skill requires valid launch and target ranks.",
+      "- Highlight any skill in combat to inspect its live range, hit chance, and damage below.",
+      "- Spend squad Momentum on Overclock Surge to gain an extra action and shed 10 Dread.",
+      "- Scoring a kill during an Overclocked turn refunds Momentum to keep your assault rolling."
+    ],
+    [
+      "DREAD, DEATH-RATTLE & BONDS",
+      "- At 100 Dread, an indenture faces a Reckoning and either becomes Exalted or Collapses.",
+      "- Reaching 200 Dread causes a fatal Soul Break, while negative Dread grants crit-boosting Fervor.",
+      "- Dropping to 0 HP puts a hero on Death-Rattle, where surviving blows can leave permanent injuries.",
+      "- Replace scars with Grafts or Canonize them for power, and pair Bonded allies for +15% damage."
+    ],
+    [
+      "FIELD TELEMETRY & BOURSE RECON",
+      "Company sectors build Telemetry (0-100). Unclaimed sectors like the Perimeter yield none.",
+      "Gain it from nodes (+10), fights (+35-55), Oddities (+20), and Augur hits (+8/+15).",
+      "Extract at 100/100 to deduce a [BUY], [HOLD], or [SELL] Bourse rating for that company."
+    ],
+    [
+      "THE BOURSE, OUTPOSTS & PERIMETER",
+      "- Buy Merchant Guild shares for steady dividends, tariff immunity, and roster-wide Patents.",
+      "- Short rival houses with Wind-Sales, then crash their stock through Sabotage contracts.",
+      "- Fortify your encampment with Outposts, but stay within your Reactor MW capacity or suffer accuracy penalties.",
+      "- Sweep the Factorium Perimeter regularly, because unchecked Threat triggers costly depot raids."
+    ]
+  ],
+  "tome_lines": [
+    "- SPEED & RANKS: Speed sets turn order; skills require valid launch/target ranks.",
+    "- MOMENTUM & OVERCLOCK: Spend Momentum in combat for +1 Action and -10 Dread.",
+    "- DREAD & RECKONING: At 100 Dread, indentures face Exalted or Collapse; 200 triggers Soul Break.",
+    "- GUILD DRILLS: Train permanent doctrines per hero (Apprentice -> Journeyman -> Master).",
+    "- BOURSE & PATENTS: Shares pay fixed dividends and unlock roster-wide Guild Patents.",
+    "  - Field Telemetry: Hit 100/100 in a company sector and extract to deduce a [BUY]/[HOLD]/[SELL] rating for the equity.",
+    "- WIND-SALES & INTEL: Short stocks with Wind-Sales and spend Intel for doctrines, scans of oddities, and more.",
+    "- PERIMETER DEFENSE: Sweep the Factorium Perimeter regularly; a high Threat there triggers depot raids.",
+    "- PANOPTICON AUDIT: Pay the quota each cycle, or buy out the sector to seize sovereignty."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+    "factions": [
+        { "id": 1, "name": "House Valerius", "type": "Aristocracy", "tax_rate": 25 },
+        { "id": 2, "name": "The Vesperian Margraviate", "type": "Margraviate", "tax_rate": 20 },
+        { "id": 3, "name": "The Palatine Chancery", "type": "Empire", "tax_rate": 40 },
+        { "id": 4, "name": "The Crimson Synod", "type": "Monastic Order", "tax_rate": 15 },
+        { "id": 5, "name": "The Free-Caravan Compact", "type": "Independent", "tax_rate": 0 },
+        { "id": 6, "name": "The Burgher-Bank of Oros", "type": "Clearinghouse", "tax_rate": 15 },
+        { "id": 7, "name": "The Foundry-Guilds of Kaelen", "type": "Artisan Cartel", "tax_rate": 20 },
+        { "id": 8, "name": "House Corvus", "type": "Frontier Barony", "tax_rate": 10 }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+  "mutilations": [
+    {
+      "id": 1, "name": "Shattered Knee", "spd_mod": -4, "acc_mod": 0, "dodge_mod": -15,
+      "canonized_name": "The Kneeling Penitent", "canon_dmg_mod": 25, "canon_crit_mod": 0, "canon_res_stun": 200
+    },
+    {
+      "id": 2, "name": "Gouged Eye", "spd_mod": 0, "acc_mod": -30, "dodge_mod": -5,
+      "canonized_name": "The Blind Oracle", "canon_dmg_mod": 0, "canon_crit_mod": 25, "canon_res_stun": 0
+    },
+    {
+      "id": 3, "name": "Pierced Lung", "spd_mod": -2, "acc_mod": -10, "dodge_mod": -10,
+      "canonized_name": "The Breathless Martyr", "canon_dmg_mod": 15, "canon_crit_mod": 10, "canon_res_stun": 50
+    },
+    {
+      "id": 4, "name": "Severed Hand", "spd_mod": 0, "acc_mod": -15, "dodge_mod": -20,
+      "canonized_name": "The One-Armed Zealot", "canon_dmg_mod": 30, "canon_crit_mod": 0, "canon_res_stun": 30
+    },
+    {
+      "id": 5, "name": "Fractured Skull", "spd_mod": -3, "acc_mod": -15, "dodge_mod": -10,
+      "canonized_name": "The Broken Pillar", "canon_dmg_mod": 0, "canon_crit_mod": 0, "canon_res_stun": 300
+    },
+    {
+      "id": 6, "name": "Mangled Ear", "spd_mod": 0, "acc_mod": 0, "dodge_mod": -25,
+      "canonized_name": "The Deafened Ascetic", "canon_dmg_mod": 10, "canon_crit_mod": 10, "canon_res_stun": 100
+    },
+    {
+      "id": 7, "name": "Smashed Jaw", "spd_mod": 0, "acc_mod": -10, "dodge_mod": 0,
+      "canonized_name": "The Voiceless Prophet", "canon_dmg_mod": 20, "canon_crit_mod": 15, "canon_res_stun": 0
+    },
+    {
+      "id": 8, "name": "Crushed Ribs", "spd_mod": -5, "acc_mod": 0, "dodge_mod": -20,
+      "canonized_name": "The Flagellant", "canon_dmg_mod": 15, "canon_crit_mod": 20, "canon_res_stun": 0
+    },
+    {
+      "id": 9, "name": "Severed Toes", "spd_mod": -3, "acc_mod": 0, "dodge_mod": -15,
+      "canonized_name": "The Hobbled Saint", "canon_dmg_mod": 10, "canon_crit_mod": 0, "canon_res_stun": 50
+    },
+    {
+      "id": 10, "name": "Torn Shoulder Muscle", "spd_mod": -1, "acc_mod": -10, "dodge_mod": -5,
+      "canonized_name": "The Bound Defender", "canon_dmg_mod": 10, "canon_crit_mod": 15, "canon_res_stun": 40
+    }
+  ]
+}

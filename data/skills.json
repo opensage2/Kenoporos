@@ -1,0 +1,1926 @@
+{
+  "skills": [
+    {
+      "id": 1,
+      "name": "Hydraulic Ram",
+      "description": "Heavy kinetic smash. Crushes Automata plating (+35% vs Automata).",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 0,
+      "slot_dmg_mod": [
+        15,
+        15,
+        0,
+        0
+      ],
+      "crit_mod": 4,
+      "bane_target": 1,
+      "bane_mult": 35
+    },
+    {
+      "id": 2,
+      "name": "Sunder Plate",
+      "description": "Strips -20% Breach & Plasma armor for 3 turns.",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        -15,
+        -15,
+        -25,
+        0
+      ],
+      "effect_type": 4,
+      "effect_chance": 135,
+      "effect_amount": 1,
+      "effect_dur": 3
+    },
+    {
+      "id": 3,
+      "name": "Mag-Anchor",
+      "description": "Locks footing (Gyro-Lock) and deploys +2 Block.",
+      "valid_launch": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "is_heal": 1,
+      "heal_min": 0,
+      "heal_max": 0,
+      "apply_block": 2,
+      "effect_type": 12,
+      "effect_amount": 1,
+      "effect_dur": 2,
+      "cooldown": 2
+    },
+    {
+      "id": 4,
+      "name": "Breach Cleave",
+      "description": "Frontline sweep that exposes targets (+Vulnerable).",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": -5,
+      "slot_dmg_mod": [
+        -25,
+        -25,
+        0,
+        0
+      ],
+      "is_aoe": 1,
+      "apply_vuln": 1,
+      "cooldown": 1
+    },
+    {
+      "id": 5,
+      "name": "Telemetry Spike",
+      "description": "Plasma dart. Tags target to siphon +15 Momentum & Intel per hit.",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        -25,
+        -25,
+        -25,
+        -25
+      ],
+      "effect_type": 9,
+      "effect_chance": 140,
+      "effect_amount": 1,
+      "effect_dur": 3,
+      "clears_stealth": 1
+    },
+    {
+      "id": 6,
+      "name": "Vector Lunge",
+      "description": "Surges forward 2 ranks for a high-crit strike.",
+      "valid_launch": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        35,
+        35,
+        35,
+        0
+      ],
+      "crit_mod": 12,
+      "self_move": -2
+    },
+    {
+      "id": 7,
+      "name": "Phase Cloak",
+      "description": "Steps back 1 rank, enters Stealth, and Target-Locks foe.",
+      "valid_launch": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        -35,
+        -35,
+        -35,
+        -35
+      ],
+      "apply_stealth": 2,
+      "apply_combo": 1,
+      "self_move": 1,
+      "cooldown": 2
+    },
+    {
+      "id": 8,
+      "name": "Optic Scramble",
+      "description": "Blinds and Suppresses (-3 SPD, -10 DDG) enemy backline.",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        -40,
+        -40,
+        -40,
+        -40
+      ],
+      "apply_blind": 1,
+      "effect_type": 13,
+      "effect_chance": 125,
+      "effect_amount": 1,
+      "effect_dur": 2
+    },
+    {
+      "id": 9,
+      "name": "Arc-Coil Vial",
+      "description": "Plasma charge. Coats target in Superconductive (50% arc splash).",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        -20,
+        -20,
+        -20,
+        -20
+      ],
+      "effect_type": 11,
+      "effect_chance": 140,
+      "effect_amount": 1,
+      "effect_dur": 3
+    },
+    {
+      "id": 10,
+      "name": "Slag Canister",
+      "description": "Corrosive AoE across Ranks 2-4 applying 3/t Corrosion.",
+      "valid_launch": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "valid_target": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        0,
+        -45,
+        -45,
+        -45
+      ],
+      "is_aoe": 1,
+      "effect_type": 2,
+      "effect_chance": 130,
+      "effect_amount": 3,
+      "effect_dur": 3
+    },
+    {
+      "id": 11,
+      "name": "Catalyst Detonate",
+      "description": "Plasma surge that detonates Target-Lock for massive damage.",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "consume_combo": 1,
+      "crit_mod": 8
+    },
+    {
+      "id": 12,
+      "name": "Alchemical Purge",
+      "description": "Cleanses all DoTs and restores minor vitality.",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "is_heal": 1,
+      "heal_min": 4,
+      "heal_max": 6,
+      "clears_dots": 1,
+      "cooldown": 1
+    },
+    {
+      "id": 13,
+      "name": "Mag-Harpoon",
+      "description": "Pulls backliner 2 ranks and Magnetizes them for collisions.",
+      "valid_launch": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "valid_target": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        0,
+        -20,
+        -20,
+        -20
+      ],
+      "move_target": -2,
+      "move_chance": 150,
+      "effect_type": 10,
+      "effect_chance": 135,
+      "effect_amount": 1,
+      "effect_dur": 2
+    },
+    {
+      "id": 14,
+      "name": "Breach Pike",
+      "description": "High-impact kinetic thrust (+35% vs Corporate Retainers).",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        10,
+        10,
+        0,
+        0
+      ],
+      "crit_mod": 6,
+      "bane_target": 4,
+      "bane_mult": 35
+    },
+    {
+      "id": 15,
+      "name": "Repulsor Bash",
+      "description": "Shoves target back 1 rank, triggering Magnetic Collisions & Overwatch.",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        -10,
+        -10,
+        0,
+        0
+      ],
+      "move_target": 1,
+      "move_chance": 145,
+      "apply_vuln": 1
+    },
+    {
+      "id": 16,
+      "name": "Execution Hook",
+      "description": "Detonates Target-Lock on frontline targets.",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        15,
+        15,
+        15,
+        0
+      ],
+      "consume_combo": 1,
+      "crit_mod": 10
+    },
+    {
+      "id": 17,
+      "name": "Oath-Blade",
+      "description": "Disciplined kinetic strike (+35% vs Void-Scum).",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        15,
+        15,
+        0,
+        0
+      ],
+      "crit_mod": 5,
+      "bane_target": 3,
+      "bane_mult": 35
+    },
+    {
+      "id": 18,
+      "name": "Aegis Guard",
+      "description": "Guards an ally for 2 turns and activates Riposte counter-strikes.",
+      "valid_launch": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "is_heal": 1,
+      "heal_min": 0,
+      "heal_max": 0,
+      "apply_guard": 1,
+      "apply_block": 1,
+      "effect_type": 6,
+      "effect_amount": 1,
+      "effect_dur": 2,
+      "cooldown": 1
+    },
+    {
+      "id": 19,
+      "name": "Concussion Pommel",
+      "description": "Blunt strike that Stuns frontline foes.",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        -45,
+        -45,
+        0,
+        0
+      ],
+      "effect_type": 3,
+      "effect_chance": 120,
+      "effect_amount": 1,
+      "effect_dur": 1,
+      "cooldown": 1
+    },
+    {
+      "id": 20,
+      "name": "Vanguard Lance",
+      "description": "Advances 1 rank from backline with a heavy lance thrust.",
+      "valid_launch": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "valid_target": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        0,
+        20,
+        20,
+        20
+      ],
+      "self_move": -1,
+      "crit_mod": 8
+    },
+    {
+      "id": 21,
+      "name": "Gyro-Lock Beam",
+      "description": "Plasma tether. Locks target Dodge to -100 and halts movement.",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 15,
+      "slot_dmg_mod": [
+        -25,
+        -25,
+        -25,
+        -25
+      ],
+      "effect_type": 12,
+      "effect_chance": 145,
+      "effect_amount": 1,
+      "effect_dur": 2,
+      "apply_combo": 1
+    },
+    {
+      "id": 22,
+      "name": "Plasma Verdict",
+      "description": "High-energy detonation that consumes Target-Lock.",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "consume_combo": 1,
+      "crit_mod": 10
+    },
+    {
+      "id": 23,
+      "name": "Writ of Anathema",
+      "description": "Marks target with Vulnerable, Blind, and Sundered (-20% armor).",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 15,
+      "slot_dmg_mod": [
+        -50,
+        -50,
+        -50,
+        -50
+      ],
+      "apply_vuln": 1,
+      "apply_blind": 1,
+      "effect_type": 4,
+      "effect_chance": 130,
+      "effect_amount": 1,
+      "effect_dur": 2,
+      "cooldown": 1
+    },
+    {
+      "id": 24,
+      "name": "Excommunicate",
+      "description": "Disavows a Scion or hexes an enemy with dread.",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "is_heal": 1,
+      "heal_min": 0,
+      "heal_max": 0,
+      "effect_type": 17,
+      "effect_amount": 1,
+      "effect_dur": 4,
+      "cooldown": 2
+    },
+    {
+      "id": 25,
+      "name": "Razor Feint",
+      "description": "Advances 1 rank and inflicts Laceration (bleeds + tears on move).",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        -10,
+        -10,
+        -10,
+        0
+      ],
+      "self_move": -1,
+      "effect_type": 15,
+      "effect_chance": 130,
+      "effect_amount": 1,
+      "effect_dur": 3
+    },
+    {
+      "id": 26,
+      "name": "Deck-Sweep",
+      "description": "Vaults back 2 ranks from Rank 1 for a brutal finisher.",
+      "valid_launch": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "crit_mod": 12,
+      "self_move": 2,
+      "consume_combo": 1
+    },
+    {
+      "id": 27,
+      "name": "Adrenal Overclock",
+      "description": "Grants +1 Action next round and +2 SPD.",
+      "valid_launch": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "is_heal": 1,
+      "heal_min": 0,
+      "heal_max": 0,
+      "effect_type": 8,
+      "effect_amount": 1,
+      "effect_dur": 2,
+      "cooldown": 3
+    },
+    {
+      "id": 28,
+      "name": "Flash-Cut",
+      "description": "Blinds target and pushes them back 1 rank.",
+      "valid_launch": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        -30,
+        -30,
+        -30,
+        0
+      ],
+      "apply_blind": 1,
+      "move_target": 1,
+      "move_chance": 130
+    },
+    {
+      "id": 29,
+      "name": "Rending Hounds",
+      "description": "Inflicts Laceration (+35% vs Mutants). Tears open if target shifts.",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        -10,
+        -10,
+        -10,
+        -10
+      ],
+      "effect_type": 15,
+      "effect_chance": 135,
+      "effect_amount": 1,
+      "effect_dur": 3,
+      "bane_target": 2,
+      "bane_mult": 35
+    },
+    {
+      "id": 30,
+      "name": "Flush Quarry",
+      "description": "Strips Stealth, applies Target-Lock, and pulls target forward 1.",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 15,
+      "slot_dmg_mod": [
+        0,
+        -35,
+        -35,
+        -35
+      ],
+      "clears_stealth": 1,
+      "apply_combo": 1,
+      "move_target": -1,
+      "move_chance": 140
+    },
+    {
+      "id": 31,
+      "name": "Watch-Hound",
+      "description": "Guards an ally for 2 turns and grants +1 Block.",
+      "valid_launch": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "is_heal": 1,
+      "heal_min": 0,
+      "heal_max": 0,
+      "apply_guard": 1,
+      "apply_block": 1,
+      "cooldown": 1
+    },
+    {
+      "id": 32,
+      "name": "Pack Harrying",
+      "description": "AoE assault across Ranks 1-3 applying 2/t Bleed.",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "acc_mod": 0,
+      "slot_dmg_mod": [
+        -40,
+        -40,
+        -40,
+        0
+      ],
+      "is_aoe": 1,
+      "effect_type": 1,
+      "effect_chance": 120,
+      "effect_amount": 2,
+      "effect_dur": 3
+    },
+    {
+      "id": 33,
+      "name": "Trauma Triage",
+      "description": "Targeted surgical heal (8-12 HP) that purges active DoTs.",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "is_heal": 1,
+      "heal_min": 8,
+      "heal_max": 12,
+      "clears_dots": 1,
+      "cooldown": 1
+    },
+    {
+      "id": 34,
+      "name": "Aegis Injector",
+      "description": "Deploys 2 Aegis shields (absorbs 2 hits completely) + minor heal.",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "is_heal": 1,
+      "heal_min": 2,
+      "heal_max": 4,
+      "effect_type": 5,
+      "effect_amount": 2,
+      "effect_dur": 3,
+      "cooldown": 2
+    },
+    {
+      "id": 35,
+      "name": "Bio-Mist",
+      "description": "Party-wide stabilizing mist (4-6 HP).",
+      "valid_launch": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "is_heal": 1,
+      "heal_min": 4,
+      "heal_max": 6,
+      "is_aoe": 1,
+      "cooldown": 2
+    },
+    {
+      "id": 36,
+      "name": "Stun-Arc Probe",
+      "description": "Blinds and Stuns aggressive frontliners.",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        -35,
+        -35,
+        -35,
+        0
+      ],
+      "apply_blind": 1,
+      "effect_type": 3,
+      "effect_chance": 115,
+      "effect_amount": 1,
+      "effect_dur": 1,
+      "cooldown": 1
+    },
+    {
+      "id": 37,
+      "name": "Sabot Slug",
+      "description": "High-velocity kinetic rifle shot against Ranks 2-4.",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        0,
+        10,
+        10,
+        15
+      ],
+      "crit_mod": 8
+    },
+    {
+      "id": 38,
+      "name": "Kill-Zone",
+      "description": "Locks Overwatch onto target's slot (2 intercept shots on movement).",
+      "valid_launch": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        -40,
+        -40,
+        -40,
+        -40
+      ],
+      "effect_type": 16,
+      "effect_chance": 200,
+      "effect_amount": 2,
+      "effect_dur": 2,
+      "cooldown": 1
+    },
+    {
+      "id": 39,
+      "name": "Rail-Lance",
+      "description": "Plasma-charged penetrator that detonates Target-Lock.",
+      "valid_launch": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "consume_combo": 1,
+      "crit_mod": 10,
+      "cooldown": 1
+    },
+    {
+      "id": 40,
+      "name": "Point-Blank",
+      "description": "Emergency Rank 1 blast. High damage and steps back 1 rank.",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 0,
+      "slot_dmg_mod": [
+        35,
+        20,
+        0,
+        0
+      ],
+      "self_move": 1,
+      "move_target": 1,
+      "move_chance": 130
+    },
+    {
+      "id": 41,
+      "name": "Iron Scourge",
+      "description": "Vicious lash inflicting 4/t Bleed on frontline foes.",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        -10,
+        -10,
+        0,
+        0
+      ],
+      "effect_type": 1,
+      "effect_chance": 140,
+      "effect_amount": 4,
+      "effect_dur": 3
+    },
+    {
+      "id": 42,
+      "name": "Blood Frenzy",
+      "description": "Enters Blood Frenzy (+25% dmg dealt & taken) and restores 6-9 HP.",
+      "valid_launch": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "is_heal": 1,
+      "heal_min": 6,
+      "heal_max": 9,
+      "clears_dots": 1,
+      "effect_type": 7,
+      "effect_amount": 1,
+      "effect_dur": 3,
+      "cooldown": 2
+    },
+    {
+      "id": 43,
+      "name": "Martyr's Cleave",
+      "description": "Consumes Target-Lock for a devastating frontline blow.",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 0,
+      "slot_dmg_mod": [
+        20,
+        20,
+        0,
+        0
+      ],
+      "consume_combo": 1,
+      "effect_type": 1,
+      "effect_chance": 125,
+      "effect_amount": 3,
+      "effect_dur": 3
+    },
+    {
+      "id": 44,
+      "name": "Sanguine Rain",
+      "description": "AoE across Ranks 2-3 applying Bleed and Vulnerable.",
+      "valid_launch": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "valid_target": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "acc_mod": 0,
+      "slot_dmg_mod": [
+        0,
+        -45,
+        -45,
+        0
+      ],
+      "is_aoe": 1,
+      "apply_vuln": 1,
+      "effect_type": 1,
+      "effect_chance": 125,
+      "effect_amount": 3,
+      "effect_dur": 3,
+      "cooldown": 1
+    },
+    {
+      "id": 45,
+      "name": "Suppressing Fire",
+      "description": "Pins target with Suppressed (-3 SPD, -10 DDG) and Target-Lock.",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        -25,
+        -25,
+        -25,
+        -25
+      ],
+      "effect_type": 13,
+      "effect_chance": 140,
+      "effect_amount": 1,
+      "effect_dur": 2,
+      "apply_combo": 1
+    },
+    {
+      "id": 46,
+      "name": "Charter Aegis",
+      "description": "Grants an ally 1 Aegis shield and +1 Block.",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "is_heal": 1,
+      "heal_min": 0,
+      "heal_max": 0,
+      "apply_block": 1,
+      "effect_type": 5,
+      "effect_amount": 1,
+      "effect_dur": 2,
+      "cooldown": 1
+    },
+    {
+      "id": 47,
+      "name": "Sow Paranoia",
+      "description": "AoE psy-broadcast inflicting Paranoia (+4 Dread/t) and Blind.",
+      "valid_launch": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        -55,
+        -55,
+        -55,
+        -55
+      ],
+      "is_aoe": 1,
+      "apply_blind": 1,
+      "effect_type": 14,
+      "effect_chance": 125,
+      "effect_amount": 1,
+      "effect_dur": 2,
+      "cooldown": 2
+    },
+    {
+      "id": 48,
+      "name": "Executive Order",
+      "description": "Overclocks an ally (+1 Action next round, +2 SPD).",
+      "valid_launch": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "is_heal": 1,
+      "heal_min": 0,
+      "heal_max": 0,
+      "effect_type": 8,
+      "effect_amount": 1,
+      "effect_dur": 2,
+      "cooldown": 3
+    },
+    {
+      "id": 99,
+      "name": "Scrap Shiv",
+      "valid_launch": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 0,
+      "slot_dmg_mod": [
+        0,
+        0,
+        -40,
+        -40
+      ],
+      "effect_type": 1,
+      "effect_chance": 110,
+      "effect_amount": 2,
+      "effect_dur": 2
+    },
+    {
+      "id": 101,
+      "name": "Kinetic Strike",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 0,
+      "slot_dmg_mod": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "crit_mod": 4
+    },
+    {
+      "id": 102,
+      "name": "Rending Blow",
+      "valid_launch": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "acc_mod": 0,
+      "slot_dmg_mod": [
+        -10,
+        -10,
+        -10,
+        0
+      ],
+      "effect_type": 1,
+      "effect_chance": 110,
+      "effect_amount": 2,
+      "effect_dur": 3
+    },
+    {
+      "id": 103,
+      "name": "Breach Slam",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": -5,
+      "slot_dmg_mod": [
+        10,
+        10,
+        0,
+        0
+      ],
+      "move_target": 1,
+      "move_chance": 120,
+      "effect_type": 4,
+      "effect_chance": 115,
+      "effect_amount": 1,
+      "effect_dur": 2,
+      "cooldown": 1
+    },
+    {
+      "id": 104,
+      "name": "Suppressing Volley",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        -10,
+        -10,
+        -10,
+        -10
+      ],
+      "effect_type": 13,
+      "effect_chance": 110,
+      "effect_amount": 1,
+      "effect_dur": 2
+    },
+    {
+      "id": 105,
+      "name": "Target-Lock Beam",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        -30,
+        -30,
+        -30,
+        -30
+      ],
+      "apply_combo": 1,
+      "apply_vuln": 1
+    },
+    {
+      "id": 106,
+      "name": "Plasma Lance",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "consume_combo": 1,
+      "crit_mod": 8
+    },
+    {
+      "id": 107,
+      "name": "Audit Writ",
+      "valid_launch": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        -40,
+        -40,
+        -40,
+        -40
+      ],
+      "effect_type": 14,
+      "effect_chance": 120,
+      "effect_amount": 1,
+      "effect_dur": 2,
+      "apply_blind": 1
+    },
+    {
+      "id": 108,
+      "name": "Corrosive Bile",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        -20,
+        -20,
+        -20,
+        -20
+      ],
+      "effect_type": 2,
+      "effect_chance": 120,
+      "effect_amount": 3,
+      "effect_dur": 3
+    },
+    {
+      "id": 109,
+      "name": "Field Patch",
+      "valid_launch": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "is_heal": 1,
+      "heal_min": 6,
+      "heal_max": 10,
+      "apply_block": 1,
+      "cooldown": 2
+    },
+    {
+      "id": 110,
+      "name": "Orbital Barrage",
+      "valid_launch": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 0,
+      "slot_dmg_mod": [
+        -35,
+        -35,
+        -35,
+        -35
+      ],
+      "is_aoe": 1,
+      "cooldown": 2
+    },
+    {
+      "id": 111,
+      "name": "Mag-Lock Clamp",
+      "valid_launch": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        -35,
+        -35,
+        -35,
+        -35
+      ],
+      "effect_type": 12,
+      "effect_chance": 125,
+      "effect_amount": 1,
+      "effect_dur": 2,
+      "cooldown": 2
+    },
+    {
+      "id": 112,
+      "name": "Ablative Matrix",
+      "valid_launch": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "valid_target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "is_heal": 1,
+      "heal_min": 4,
+      "heal_max": 8,
+      "effect_type": 5,
+      "effect_amount": 1,
+      "effect_dur": 2,
+      "cooldown": 3
+    },
+    {
+      "id": 113,
+      "name": "Shadow-Lunge",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "crit_mod": 10
+    },
+    {
+      "id": 114,
+      "name": "Corrosive Bile",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 0,
+      "slot_dmg_mod": [
+        -15,
+        -15,
+        -15,
+        -15
+      ],
+      "crit_mod": 0
+    },
+    {
+      "id": 115,
+      "name": "Foreclosure Writ",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        -40,
+        -40,
+        -40,
+        -40
+      ],
+      "crit_mod": 0
+    },
+    {
+      "id": 116,
+      "name": "Static Litany",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        -50,
+        -50,
+        -50,
+        -50
+      ],
+      "crit_mod": 0
+    },
+    {
+      "id": 117,
+      "name": "Pneumatic Slam",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": -5,
+      "slot_dmg_mod": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "crit_mod": 0
+    },
+    {
+      "id": 118,
+      "name": "Ablative Brace",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 0,
+      "slot_dmg_mod": [
+        -10,
+        -10,
+        -10,
+        -10
+      ],
+      "crit_mod": 0
+    },
+    {
+      "id": 119,
+      "name": "Siphon-Bite",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "crit_mod": 8
+    },
+    {
+      "id": 120,
+      "name": "Drag-Hook",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        -10,
+        -10,
+        -10,
+        -10
+      ],
+      "crit_mod": 0
+    },
+    {
+      "id": 121,
+      "name": "Cinder-Flash",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "crit_mod": 0
+    },
+    {
+      "id": 122,
+      "name": "Shred-Salvo",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 5,
+      "slot_dmg_mod": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "crit_mod": 6
+    },
+    {
+      "id": 123,
+      "name": "Vat-Triage",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 0,
+      "slot_dmg_mod": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "crit_mod": 0
+    },
+    {
+      "id": 124,
+      "name": "Mag-Tether",
+      "valid_launch": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valid_target": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "acc_mod": 10,
+      "slot_dmg_mod": [
+        -30,
+        -30,
+        -30,
+        -30
+      ],
+      "crit_mod": 0
+    }
+  ]
+}

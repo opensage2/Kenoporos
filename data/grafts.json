@@ -1,0 +1,17 @@
+{
+    "grafts": [
+        { "id": 1, "name": "Pneumatic Iron-Strut", "type": 1, "target_mut": 1, "desc": "Heavy piston-driven leg replacement.", "dmg_mod_percent": 15, "acc_mod": 0, "dodge_mod": -10, "spd_mod": 1, "stress_penalty": 25 },
+        { "id": 2, "name": "Sub-Dermal Targeting Array", "type": 1, "target_mut": 2, "desc": "Wires driven into the visual cortex.", "dmg_mod_percent": 0, "acc_mod": 25, "dodge_mod": 0, "spd_mod": 0, "stress_penalty": 25 },
+        { "id": 3, "name": "Industrial Chem-Lung", "type": 1, "target_mut": 3, "desc": "Loud, churning respirator pump.", "dmg_mod_percent": 0, "acc_mod": 0, "dodge_mod": 10, "spd_mod": 2, "stress_penalty": 25 },
+        { "id": 4, "name": "Archotech Seraph-Limb", "type": 2, "target_mut": 1, "desc": "Pale-alloy limb fused to the nervous system.", "dmg_mod_percent": 30, "acc_mod": 0, "dodge_mod": 15, "spd_mod": 6, "stress_penalty": 0 },
+        { "id": 5, "name": "Archotech Oracle-Optic", "type": 2, "target_mut": 2, "desc": "Crystalline sphere feeding live telemetry.", "dmg_mod_percent": 15, "acc_mod": 40, "dodge_mod": 0, "spd_mod": 0, "stress_penalty": 0 },
+        { "id": 6, "name": "Archotech Aegis-Bellows", "type": 2, "target_mut": 3, "desc": "Oxygenates blood to superhuman levels.", "dmg_mod_percent": 10, "acc_mod": 0, "dodge_mod": 25, "spd_mod": 4, "stress_penalty": 0 },
+        { "id": 7, "name": "Rivet-Claw Manipulator", "type": 1, "target_mut": 4, "desc": "Crushing industrial vice-hand.", "dmg_mod_percent": 20, "acc_mod": -5, "dodge_mod": 0, "spd_mod": 0, "stress_penalty": 20 },
+        { "id": 8, "name": "Bolted Cranial Plate", "type": 1, "target_mut": 5, "desc": "Thick hull-iron riveted over the skull.", "dmg_mod_percent": 0, "acc_mod": 5, "dodge_mod": -5, "spd_mod": 0, "stress_penalty": 20 },
+        { "id": 9, "name": "Vox-Horn Acoustic Array", "type": 1, "target_mut": 6, "desc": "Brass receiver bolted to the mastoid bone.", "dmg_mod_percent": 0, "acc_mod": 5, "dodge_mod": 10, "spd_mod": 1, "stress_penalty": 15 },
+        { "id": 10, "name": "Iron-Hinge Vox-Jaw", "type": 1, "target_mut": 7, "desc": "Mechanical mandible that rasps orders.", "dmg_mod_percent": 10, "acc_mod": 5, "dodge_mod": 0, "spd_mod": 0, "stress_penalty": 20 },
+        { "id": 11, "name": "External Rib-Cage Brace", "type": 1, "target_mut": 8, "desc": "Hydraulic torso frame supporting the lungs.", "dmg_mod_percent": 10, "acc_mod": 0, "dodge_mod": -5, "spd_mod": 1, "stress_penalty": 20 },
+        { "id": 12, "name": "Mag-Lock Sabaton", "type": 1, "target_mut": 9, "desc": "Magnetic deck-boot welded to the ankle.", "dmg_mod_percent": 5, "acc_mod": 5, "dodge_mod": 5, "spd_mod": 1, "stress_penalty": 15 },
+        { "id": 13, "name": "Servo-Pulley Pauldron", "type": 1, "target_mut": 10, "desc": "External winch assisting the sword arm.", "dmg_mod_percent": 15, "acc_mod": 5, "dodge_mod": -5, "spd_mod": 0, "stress_penalty": 20 }
+    ]
+}

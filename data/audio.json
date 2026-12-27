@@ -1,0 +1,85 @@
+{
+  "hq_track": "data/audio/hq_rites.mp3",
+  "explore_base": "data/audio/explore_dark_ambience.mp3",
+  "combat_layer": "data/audio/combat_layer.mp3",
+  "combat_boss": "data/audio/boss_choir_2.mp3",
+  "hq_silence_sec": 1.0,
+  "fade_sec": 1.2,
+  "playlist": [
+    {
+      "title": "Rites of the Factorium",
+      "file": "data/audio/hq_rites.mp3",
+      "context": "hq",
+      "gain": 0.75
+    },
+    {
+      "title": "Agnus Dei",
+      "file": "data/audio/hq_agnus_dei.mp3",
+      "context": "hq",
+      "gain": 0.75
+    },
+    {
+      "title": "Chancery Chant",
+      "file": "data/audio/hq_gregorian.mp3",
+      "context": "hq",
+      "gain": 0.75
+    },
+    {
+      "title": "Cathedral of Shadows",
+      "file": "data/audio/hq_cathedral_shadows.mp3",
+      "context": "hq",
+      "gain": 0.75
+    },
+    {
+      "title": "Hull Resonance",
+      "file": "data/audio/explore_dark_ambience.mp3",
+      "context": "explore",
+      "gain": 0.8
+    },
+    {
+      "title": "Eternal Terror",
+      "file": "data/audio/explore_eternal_terror.mp3",
+      "context": "explore",
+      "gain": 0.8
+    },
+    {
+      "title": "Void Division",
+      "file": "data/audio/combat_division.mp3",
+      "context": "combat",
+      "gain": 0.85
+    },
+    {
+      "title": "Heavy Industry Crusade",
+      "file": "data/audio/combat_crusade.mp3",
+      "context": "combat",
+      "gain": 0.85
+    },
+    {
+      "title": "Panopticon Requiem",
+      "file": "data/audio/boss_choir_1.mp3",
+      "context": "boss",
+      "gain": 0.85
+    },
+    {
+      "title": "Panopticon Siege",
+      "file": "data/audio/boss_choir_2.mp3",
+      "context": "boss",
+      "gain": 0.85
+    }
+  ],
+  "sfx": {
+    "ui_move": "data/audio/sfx/ui_move.mp3",
+    "ui_confirm": "data/audio/sfx/ui_confirm.mp3",
+    "ui_cancel": "data/audio/sfx/ui_cancel.mp3",
+    "combat_hit": "data/audio/sfx/combat_hit.mp3",
+    "combat_heal": "data/audio/sfx/combat_heal.mp3",
+    "status_apply": "data/audio/sfx/status_apply.mp3",
+    "patent_unlock": "data/audio/sfx/patent_unlock.mp3",
+    "ui_denied": "data/audio/sfx/ui_denied.mp3",
+    "scandal_leak": "data/audio/sfx/scandal_leak.mp3",
+    "wreck_shatter": "data/audio/sfx/wreck_shatter.mp3",
+    "mutiny": "data/audio/sfx/mutiny.mp3",
+    "combat_miss": "data/audio/sfx/combat_miss.mp3",
+    "outlook_ready": "data/audio/sfx/outlook_ready.mp3"
+  }
+}

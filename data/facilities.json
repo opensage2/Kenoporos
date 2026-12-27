@@ -1,0 +1,303 @@
+{
+  "facilities": [
+    {
+      "id": 1,
+      "name": "Augur Spire",
+      "faction_sponsor": "The Palatine Chancery",
+      "faction_sponsor_id": 3,
+      "description": "Deep-void telemetry scanners mounted atop the Factorium. Reveals hazard nodes and boss locations on the expedition map.",
+      "effect_type": 2,
+      "effect_values": [
+        1,
+        2,
+        3
+      ],
+      "power_draw_mw": 15,
+      "max_levels": 3,
+      "build_cost_cr": [
+        250,
+        600,
+        1200
+      ],
+      "build_cost_iron": [
+        5,
+        12,
+        25
+      ],
+      "upkeep_fuel": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Void-Fuel Condenser",
+      "faction_sponsor": "The Vesperian Margraviate",
+      "faction_sponsor_id": 2,
+      "description": "Refines raw void-brine into usable lander fuel for transit across the Outlands. Generates free fuel between expeditions.",
+      "effect_type": 3,
+      "target_item_id": 2,
+      "effect_values": [
+        1,
+        2,
+        4
+      ],
+      "power_draw_mw": 25,
+      "max_levels": 3,
+      "build_cost_cr": [
+        400,
+        850,
+        1500
+      ],
+      "build_cost_iron": [
+        10,
+        20,
+        40
+      ],
+      "upkeep_fuel": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Medicae Ward",
+      "faction_sponsor": "The Crimson Synod",
+      "faction_sponsor_id": 4,
+      "description": "A consecrated triage cloister at the Factorium. Substantially reduces the credit cost of healing wounded indentures.",
+      "effect_type": 4,
+      "effect_values": [
+        20,
+        40,
+        60
+      ],
+      "power_draw_mw": 10,
+      "max_levels": 3,
+      "build_cost_cr": [
+        300,
+        750,
+        1400
+      ],
+      "build_cost_iron": [
+        4,
+        10,
+        18
+      ],
+      "upkeep_fuel": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Munitions Press",
+      "faction_sponsor": "The Foundry-Guilds of Kaelen",
+      "faction_sponsor_id": 7,
+      "description": "A heavy Guild fabricator that auto-loads free Breach Charges into your expedition hold prior to departure.",
+      "effect_type": 5,
+      "target_item_id": 5,
+      "effect_values": [
+        1,
+        2,
+        3
+      ],
+      "power_draw_mw": 35,
+      "max_levels": 3,
+      "build_cost_cr": [
+        500,
+        1000,
+        2000
+      ],
+      "build_cost_iron": [
+        15,
+        30,
+        50
+      ],
+      "upkeep_fuel": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Smuggler's Gate",
+      "faction_sponsor": "The Free-Caravan Compact",
+      "faction_sponsor_id": 5,
+      "description": "A hidden freight-gate bypassing Panopticon customs, allowing you to bring in more Outland salvage without taxation.",
+      "effect_type": 6,
+      "effect_values": [
+        10,
+        20,
+        35
+      ],
+      "power_draw_mw": 5,
+      "max_levels": 3,
+      "build_cost_cr": [
+        600,
+        1200,
+        2500
+      ],
+      "build_cost_iron": [
+        8,
+        16,
+        32
+      ],
+      "upkeep_fuel": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Tincture & Smoke Parlor",
+      "faction_sponsor": "The Free-Caravan Compact",
+      "faction_sponsor_id": 5,
+      "description": "A hazy off-duty den near the Factorium gates. Passively relieves dread for all reserve mercenaries left at base.",
+      "effect_type": 7,
+      "effect_values": [
+        15,
+        30,
+        50
+      ],
+      "power_draw_mw": 10,
+      "max_levels": 3,
+      "build_cost_cr": [
+        200,
+        500,
+        900
+      ],
+      "build_cost_iron": [
+        2,
+        5,
+        10
+      ],
+      "upkeep_fuel": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Chancery Confessional",
+      "faction_sponsor": "House Valerius",
+      "faction_sponsor_id": 1,
+      "description": "A severe conditioning chamber used to forcefully purge negative traits and lock positive behavioral traits.",
+      "effect_type": 8,
+      "effect_values": [
+        1,
+        2
+      ],
+      "power_draw_mw": 30,
+      "max_levels": 2,
+      "build_cost_cr": [
+        800,
+        1800
+      ],
+      "build_cost_iron": [
+        12,
+        24
+      ],
+      "upkeep_fuel": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Indenture Exchange",
+      "faction_sponsor": "House Corvus",
+      "faction_sponsor_id": 8,
+      "description": "A beacon hiring hall that expands roster capacity and draws cheaper mercenary contracts from passing caravans.",
+      "effect_type": 9,
+      "effect_values": [
+        15,
+        30,
+        50
+      ],
+      "power_draw_mw": 20,
+      "max_levels": 3,
+      "build_cost_cr": [
+        450,
+        900,
+        1800
+      ],
+      "build_cost_iron": [
+        6,
+        12,
+        24
+      ],
+      "upkeep_fuel": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Oros Clearinghouse Desk",
+      "faction_sponsor": "The Burgher-Bank of Oros",
+      "faction_sponsor_id": 6,
+      "description": "A private Bourse telegraph office. Provides better credit margins and lowers carrying fees on open Wind-Sales.",
+      "effect_type": 10,
+      "effect_values": [
+        25,
+        50,
+        75
+      ],
+      "power_draw_mw": 10,
+      "max_levels": 3,
+      "build_cost_cr": [
+        550,
+        1100,
+        2200
+      ],
+      "build_cost_iron": [
+        4,
+        8,
+        16
+      ],
+      "upkeep_fuel": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Kaelen Blast-Furnace",
+      "faction_sponsor": "The Foundry-Guilds of Kaelen",
+      "faction_sponsor_id": 7,
+      "description": "Smelts scrap plating from the Perimeter into market-grade Raw Iron ingots between expeditions.",
+      "effect_type": 3,
+      "target_item_id": 1,
+      "effect_values": [
+        2,
+        4,
+        7
+      ],
+      "power_draw_mw": 25,
+      "max_levels": 3,
+      "build_cost_cr": [
+        350,
+        800,
+        1600
+      ],
+      "build_cost_iron": [
+        8,
+        16,
+        30
+      ],
+      "upkeep_fuel": [
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+    "loot_table": [
+        { "id": 1, "name": "Rusted Plate Scrap", "drop_chance": 4500, "value": 10 },
+        { "id": 2, "name": "Corroded Iron Rivets", "drop_chance": 3800, "value": 5 },
+        { "id": 3, "name": "Frayed Copper Wiring", "drop_chance": 3200, "value": 15 },
+        { "id": 4, "name": "Shattered Optic Lens", "drop_chance": 2800, "value": 10 },
+        { "id": 5, "name": "Slag-Coated Casing", "drop_chance": 2400, "value": 20 },
+        { "id": 6, "name": "Torn Hazard-Cloth", "drop_chance": 1800, "value": 15 },
+        
+        { "id": 7, "name": "Depleted Energy Cell", "drop_chance": 900, "value": 15 },
+        { "id": 8, "name": "Empty Fuel Flask", "drop_chance": 850, "value": 20 },
+        { "id": 9, "name": "Contaminated Rations", "drop_chance": 700, "value": 30 },
+        { "id": 10, "name": "Voidman's Broken Shiv", "drop_chance": 650, "value": 25 },
+        { "id": 11, "name": "Ammunition Bandolier", "drop_chance": 500, "value": 40 },
+        { "id": 12, "name": "Frayed Monastic Scapular", "drop_chance": 450, "value": 45 },
+        { "id": 13, "name": "Stamped Levy-Tags", "drop_chance": 400, "value": 40 },
+
+        { "id": 14, "name": "Intact Bio-Stim", "drop_chance": 200, "value": 50 },
+        { "id": 15, "name": "Hydraulic Fluid Canister", "drop_chance": 180, "value": 55 },
+        { "id": 16, "name": "Fused Circuit Board", "drop_chance": 150, "value": 45 },
+        { "id": 17, "name": "Weathered Survey Map", "drop_chance": 120, "value": 60 },
+        { "id": 18, "name": "Salvaged Heat-Sink", "drop_chance": 100, "value": 50 },
+        { "id": 19, "name": "Reclaimed Water Filter", "drop_chance": 80, "value": 100 },
+
+        { "id": 20, "name": "Flawed Outland Quartz", "drop_chance": 70, "value": 150 },
+        { "id": 21, "name": "Smuggler's Encrypted Ledger", "drop_chance": 65, "value": 150 },
+        { "id": 22, "name": "Monastic Liturgy Scroll", "drop_chance": 60, "value": 160 },
+        { "id": 23, "name": "Sealed Medical Cache", "drop_chance": 55, "value": 175 },
+        { "id": 24, "name": "Chipped Lapis Lazuli", "drop_chance": 50, "value": 200 },
+
+        { "id": 25, "name": "Ducal Signet Ring", "drop_chance": 40, "value": 220 },
+        { "id": 26, "name": "Raw Void-Amethyst", "drop_chance": 35, "value": 250 },
+        { "id": 27, "name": "Illuminated Vellum Manuscript", "drop_chance": 30, "value": 260 },
+        { "id": 28, "name": "Vial of Synth-Blood", "drop_chance": 25, "value": 275 },
+        { "id": 29, "name": "Pristine Augur-Lens", "drop_chance": 20, "value": 280 },
+        { "id": 30, "name": "Cut Imperial Sapphire", "drop_chance": 15, "value": 350 },
+
+        { "id": 31, "name": "Archotech Gyroscope", "drop_chance": 12, "value": 300 },
+        { "id": 32, "name": "Sovereign Shield-Emitter", "drop_chance": 10, "value": 320 },
+        { "id": 33, "name": "Onyx Penance Beads", "drop_chance": 8, "value": 400 },
+        { "id": 34, "name": "Unexploded Mortar Shell", "drop_chance": 6, "value": 450 },
+        { "id": 35, "name": "Flawless First-Era Ruby", "drop_chance": 5, "value": 600 },
+        { "id": 36, "name": "Emerald Ducal Crest", "drop_chance": 4, "value": 750 },
+
+        { "id": 37, "name": "Archotech Logic Node", "drop_chance": 2, "value": 500 },
+        { "id": 38, "name": "Crystalline Memory Matrix", "drop_chance": 2, "value": 650 },
+        { "id": 39, "name": "Sovereign Command Key", "drop_chance": 1, "value": 800 },
+        { "id": 40, "name": "Aetheric Dynamo Core", "drop_chance": 1, "value": 1000 },
+        { "id": 41, "name": "Star-Diamond Reliquary", "drop_chance": 1, "value": 1250 },
+        { "id": 42, "name": "Tear of the First Martyr", "drop_chance": 1, "value": 1500 },
+        { "id": 43, "name": "Perfected Archotech Cortex", "drop_chance": 1, "value": 2000 },
+        { "id": 44, "name": "The Emperor's Writ of Trade", "drop_chance": 1, "value": 5000 }
+    ]
+}
