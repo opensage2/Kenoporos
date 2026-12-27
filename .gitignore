@@ -16,6 +16,3 @@ user_load_order.json
 
 *.o
 data/save.json
-
-*.o
-data/save.json
